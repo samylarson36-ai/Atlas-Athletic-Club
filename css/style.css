@@ -46,3 +46,4 @@ h1,h2,h3{text-transform:uppercase;letter-spacing:.02em}h1{font-weight:700}.hero 
 .duo figure:hover img{transform:scale(1.04)}
 .duo figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.2rem;background:linear-gradient(transparent,#000c);color:#fff;font:600 1rem var(--df);text-transform:uppercase;letter-spacing:.04em}
 @media(prefers-reduced-motion:reduce){.duo img{transition:none}}
+img{height:auto}
